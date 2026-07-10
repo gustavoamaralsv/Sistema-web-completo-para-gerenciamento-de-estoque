@@ -1,0 +1,5 @@
+node_modules/
+backend/database/estoque.db
+frontend/dist/
+.env
+*.log
